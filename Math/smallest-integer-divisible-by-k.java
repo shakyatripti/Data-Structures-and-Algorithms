@@ -3,6 +3,7 @@
 
 
 
+/*This solution is same as smallest all ones multiple question*/
 
 import java.io.*;
 import java.util.*;
